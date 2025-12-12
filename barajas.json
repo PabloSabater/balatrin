@@ -1,0 +1,49 @@
+[
+  {
+    "nombre": "Azul",
+    "manos_iniciales": 4,
+    "descartes_por_mano": 3,
+    "espacios_joker": 5,
+    "descripcion": "Empiezas con 1 mano adicional.",
+    "deck_png": "azul.png",
+    "tipos_cartas": ["hearts", "diamonds", "clubs", "spades"]
+  },
+  {
+    "nombre": "Red",
+    "manos_iniciales": 3,
+    "descartes_por_mano": 4,
+    "espacios_joker": 5,
+    "descripcion": "Empiezas con 1 descarte adicional.",
+    "deck_png": "red.png",
+    "tipos_cartas": ["hearts", "diamonds", "clubs", "spades"]
+  },
+  {
+    "nombre": "Azul Oscuro",
+    "manos_iniciales": 3,
+    "descartes_por_mano": 3,
+    "espacios_joker": 6,
+    "tamano_mano": 7,
+    "descripcion": "Empiezas con 1 joker mas,\n pero -1 al tamaño de mano.",
+    "deck_png": "azul_oscuro.png",
+    "tipos_cartas": ["hearts", "diamonds", "clubs", "spades"]
+  },
+  {
+    "nombre": "Rojo Oscuro",
+    "manos_iniciales": 3,
+    "descartes_por_mano": 3,
+    "espacios_joker": 4,
+    "tamano_mano": 10,
+    "descripcion": "Empiezas un joker menos,\n pero +2 al tamaño de mano.",
+    "deck_png": "rojo_oscuro.png",
+    "tipos_cartas": ["hearts", "diamonds", "clubs", "spades"]
+  },
+  {
+    "nombre": "Picas/Corazones",
+    "manos_iniciales": 3,
+    "descartes_por_mano": 3,
+    "espacios_joker": 5,
+    "descripcion": "Empiezas solo con picas y corazones.",
+    "deck_png": "spades_hearts.png",
+    "tipos_cartas": ["hearts", "spades", "spades", "hearts"]
+  }
+]
