@@ -1,5 +1,5 @@
 from collections import Counter
-from carta import Carta
+from old.carta_old import Carta
 
 class ManoPoker:
     """Representa una mano de poker y su evaluación"""

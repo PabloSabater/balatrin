@@ -5,7 +5,7 @@ Permite probar manos específicas y verificar su evaluación correcta
 """
 
 import sys
-from carta import Carta
+from old.carta_old import Carta
 from old.poker_engine_old import crear_mano_test
 
 class PokerDebugger:

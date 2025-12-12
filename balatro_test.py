@@ -1,7 +1,7 @@
 import pygame
 import sys
 import random
-from carta import Carta
+from old.carta_old import Carta
 from old.poker_engine_old import ManoPoker
 
 def crear_mano_aleatoria(num_cartas=8):
@@ -119,7 +119,7 @@ def dibujar_info_mano(screen, mano_poker, x, y):
 def main():
     pygame.init()
     screen = pygame.display.set_mode((1000, 700))
-    pygame.display.set_caption('Balatro - Sistema de Poker')
+    pygame.display.set_caption('Balatro - Test Manos')
     clock = pygame.time.Clock()
     verde_tapete = (31, 93, 58)
 
